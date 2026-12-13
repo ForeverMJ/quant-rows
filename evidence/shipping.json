@@ -1,0 +1,107 @@
+[
+  {
+    "format": "q4_0",
+    "file": "q4_0.rs",
+    "sha256": "ad38162761b02c5d7b9d50390b0e38484a4fca9510ff6877c2e90c8082b2f979",
+    "formal": {
+      "route": "width",
+      "format": "q4_0",
+      "seconds": 0.115,
+      "status": "proved_under_contract",
+      "width": 32,
+      "proved_lanes": 32,
+      "projected_leaf_programs": 4,
+      "max_blocks": 67108864
+    },
+    "native": {
+      "status": "match",
+      "rows": 4096,
+      "elements": 4255872
+    },
+    "status": "proved_under_contract"
+  },
+  {
+    "format": "q4_1",
+    "file": "q4_1.rs",
+    "sha256": "285380935dd13c834f014385aae6e9124bca2b7a194c4ab65d7ae1dde995fd8f",
+    "formal": {
+      "route": "previous",
+      "format": "q4_1",
+      "seconds": 0.113,
+      "status": "proved_under_contract",
+      "width": 32,
+      "proved_lanes": 32,
+      "projected_leaf_programs": 3,
+      "max_blocks": 67108864
+    },
+    "native": {
+      "status": "match",
+      "rows": 4096,
+      "elements": 4255872
+    },
+    "status": "proved_under_contract"
+  },
+  {
+    "format": "q5_0",
+    "file": "q5_0.rs",
+    "sha256": "9fc6830bbee53fe13d6b7f92623eab7eed156cb7e52797721b5daaa444500f41",
+    "formal": {
+      "route": "width",
+      "format": "q5_0",
+      "seconds": 0.183,
+      "status": "proved_under_contract",
+      "width": 32,
+      "proved_lanes": 32,
+      "projected_leaf_programs": 4,
+      "max_blocks": 67108864
+    },
+    "native": {
+      "status": "match",
+      "rows": 4096,
+      "elements": 4255872
+    },
+    "status": "proved_under_contract"
+  },
+  {
+    "format": "q5_1",
+    "file": "q5_1.rs",
+    "sha256": "c1906f7aa881aa7f6658e42e73feeee7a33f9325dcfeb9584cccd9b2a6862dd3",
+    "formal": {
+      "route": "product_local",
+      "format": "q5_1",
+      "seconds": 0.156,
+      "status": "proved_under_contract",
+      "width": 32,
+      "proved_lanes": 32,
+      "projected_leaf_programs": 4,
+      "max_blocks": 67108864
+    },
+    "native": {
+      "status": "match",
+      "rows": 4096,
+      "elements": 4255872
+    },
+    "status": "proved_under_contract"
+  },
+  {
+    "format": "q8_0",
+    "file": "q8_0.rs",
+    "sha256": "50af979c85ce1ba7efb17ad06c52ea398cb39bc46785bec25dd88a2cc51c8473",
+    "formal": {
+      "route": "previous",
+      "format": "q8_0",
+      "seconds": 0.067,
+      "status": "proved_under_contract",
+      "width": 32,
+      "proved_lanes": 32,
+      "projected_leaf_programs": 1,
+      "max_blocks": 67108864
+    },
+    "native": {
+      "status": "match",
+      "rows": 4096,
+      "elements": 4255872
+    },
+    "status": "proved_under_contract"
+  }
+]

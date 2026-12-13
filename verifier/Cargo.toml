@@ -1,0 +1,11 @@
+[package]
+name="auto-rows-replay"
+version="0.1.0"
+edition="2021"
+publish=false
+[lib]
+crate-type=["staticlib"]
+path="src/lib.rs"
+[dependencies]
+half="=2.7.1"
+byteorder="=1.5.1"

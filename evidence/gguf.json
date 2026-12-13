@@ -1,0 +1,26 @@
+{
+  "blk.0.attn_q.weight": {
+    "values": 82944,
+    "f32le_sha256": "72db5cf5a345a3dcfd65bc0aa6209116fcb0c5221d6031e1805fdd08eeba1887"
+  },
+  "q4_0": {
+    "values": 32992,
+    "f32le_sha256": "ea190fdfd6e51d23493fc40ba7f2cce3de3ff35446b26074557b03519e091651"
+  },
+  "q4_1": {
+    "values": 32992,
+    "f32le_sha256": "495ff6a3396a490164d3c31bdfca8298d5c95ef7905016aad2372a29bf7f6a24"
+  },
+  "q5_0": {
+    "values": 32992,
+    "f32le_sha256": "57b0f3297ae72f7e223764d24278c6f3867017c0b6312e5cbf336e4ca6554718"
+  },
+  "q5_1": {
+    "values": 32992,
+    "f32le_sha256": "b743a2fbffcd38366db10289ac50aa45ac2ed8ff32963221bb8d7b6238bb1375"
+  },
+  "q8_0": {
+    "values": 32992,
+    "f32le_sha256": "4b7e58c55ebebff43372470dd6b2deb5fe4f49e6c6411a2413b3198a777c7518"
+  }
+}

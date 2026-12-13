@@ -1,0 +1,225 @@
+[
+  {
+    "format": "q4_0",
+    "attempts": [
+      {
+        "exit": 0,
+        "ms": 7329,
+        "model": "openai/gpt-6.2-sol",
+        "usage": [
+          {
+            "total": 1448,
+            "input": 1285,
+            "output": 163,
+            "reasoning": 0,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        ]
+      }
+    ],
+    "prior_identical": [],
+    "verify_wall_s": 10.871,
+    "verification": {
+      "format": "q4_0",
+      "file": "q4_0.rs",
+      "sha256": "2d9113aee5993d204ff8de9d00156745552b6a54e41d70e83b5dd23b96c3529d",
+      "formal": {
+        "route": "previous",
+        "format": "q4_0",
+        "seconds": 0.273,
+        "status": "proved_under_contract",
+        "width": 32,
+        "proved_lanes": 32,
+        "projected_leaf_programs": 4,
+        "max_blocks": 67108864
+      },
+      "native": {
+        "status": "match",
+        "rows": 4096,
+        "elements": 4255872
+      },
+      "status": "proved_under_contract"
+    }
+  },
+  {
+    "format": "q4_1",
+    "attempts": [
+      {
+        "exit": 0,
+        "ms": 8878,
+        "model": "openai/gpt-6.2-sol",
+        "usage": [
+          {
+            "total": 1537,
+            "input": 1307,
+            "output": 159,
+            "reasoning": 71,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        ]
+      }
+    ],
+    "prior_identical": [],
+    "verify_wall_s": 10.282,
+    "verification": {
+      "format": "q4_1",
+      "file": "q4_1.rs",
+      "sha256": "5291275ddb694241826216a8c6d85d33a686cffc03385a26d0900385ec76c352",
+      "formal": {
+        "route": "previous",
+        "format": "q4_1",
+        "seconds": 0.11,
+        "status": "proved_under_contract",
+        "width": 32,
+        "proved_lanes": 32,
+        "projected_leaf_programs": 3,
+        "max_blocks": 67108864
+      },
+      "native": {
+        "status": "match",
+        "rows": 4096,
+        "elements": 4255872
+      },
+      "status": "proved_under_contract"
+    }
+  },
+  {
+    "format": "q5_0",
+    "attempts": [
+      {
+        "exit": 0,
+        "ms": 8558,
+        "model": "openai/gpt-6.2-sol",
+        "usage": [
+          {
+            "total": 1652,
+            "input": 1393,
+            "output": 259,
+            "reasoning": 0,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        ]
+      }
+    ],
+    "prior_identical": [],
+    "verify_wall_s": 11.063,
+    "verification": {
+      "format": "q5_0",
+      "file": "q5_0.rs",
+      "sha256": "b015406e8e73f354b264f4ecb445e3c37fe69879c208d89ae8ebc68fbf943dda",
+      "formal": {
+        "route": "previous",
+        "format": "q5_0",
+        "seconds": 0.181,
+        "status": "proved_under_contract",
+        "width": 32,
+        "proved_lanes": 32,
+        "projected_leaf_programs": 4,
+        "max_blocks": 67108864
+      },
+      "native": {
+        "status": "match",
+        "rows": 4096,
+        "elements": 4255872
+      },
+      "status": "proved_under_contract"
+    }
+  },
+  {
+    "format": "q5_1",
+    "attempts": [
+      {
+        "exit": 0,
+        "ms": 9820,
+        "model": "openai/gpt-6.2-sol",
+        "usage": [
+          {
+            "total": 1683,
+            "input": 1411,
+            "output": 272,
+            "reasoning": 0,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        ]
+      }
+    ],
+    "prior_identical": [],
+    "verify_wall_s": 10.436,
+    "verification": {
+      "format": "q5_1",
+      "file": "q5_1.rs",
+      "sha256": "78284ce85e70bd24e94f2c2b2c69ab56d14552d301697b198e94829bf21188af",
+      "formal": {
+        "route": "product_local",
+        "format": "q5_1",
+        "seconds": 0.001,
+        "status": "unsupported",
+        "reason": "unknown integer operand"
+      },
+      "native": {
+        "status": "match",
+        "rows": 4096,
+        "elements": 4255872
+      },
+      "status": "unsupported",
+      "width_diagnostic": "no width use normalized"
+    }
+  },
+  {
+    "format": "q8_0",
+    "attempts": [
+      {
+        "exit": 0,
+        "ms": 7153,
+        "model": "openai/gpt-6.2-sol",
+        "usage": [
+          {
+            "total": 1369,
+            "input": 1216,
+            "output": 112,
+            "reasoning": 41,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          }
+        ]
+      }
+    ],
+    "prior_identical": [],
+    "verify_wall_s": 10.152,
+    "verification": {
+      "format": "q8_0",
+      "file": "q8_0.rs",
+      "sha256": "4d443503ba762ab64248afe7fd3f473314cfe158a5ba7e243e138d52f40fd88f",
+      "formal": {
+        "route": "previous",
+        "format": "q8_0",
+        "seconds": 0.089,
+        "status": "proved_under_contract",
+        "width": 32,
+        "proved_lanes": 32,
+        "projected_leaf_programs": 1,
+        "max_blocks": 67108864
+      },
+      "native": {
+        "status": "match",
+        "rows": 4096,
+        "elements": 4255872
+      },
+      "status": "proved_under_contract"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+[package]
+name = "quant-rows"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "GGML quantized row decoding with reproducible equivalence checks"
+repository = "https://github.com/ForeverMJ/quant-rows"
+include = ["src/**", "Cargo.toml", "Cargo.lock", "README.md", "LICENSE*"]
+
+[dependencies]
+half = "=2.7.1"
