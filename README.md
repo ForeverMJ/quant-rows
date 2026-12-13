@@ -81,3 +81,9 @@ Validation wall time per candidate includes builds and replay. Subscription bill
 Re-score the archived candidates with `./scripts/verify.sh --blind`. Exit status 2 means that at least one proof remains unsupported; examine the per-candidate JSON. Candidate code, prior-duplicate checks, proof routes, usage and timing are in [the trial record](blind/results.json). The frozen generator prompt is available via `python3 verifier/make_prompt.py GGML CANDLE FORMAT --free`. The generator used the [Boulder orchestration library](https://github.com/ForeverMJ/boulder-swarm) and [text-only worker](scripts/worker.ts).
 
 MIT. Upstream license notices are included in LICENSE-GGML and LICENSE-Candle.
+
+To run fresh candidates, use the verification Python environment, Bun, the native OpenCode 1.18.33 executable, an authenticated OpenCode installation, and a Boulder checkout containing `src/orchestrator/agentLifecycle.ts` (tested at `518397f17cb5ec217bee6542298226d52d8700e0`). The runner creates a new output directory. It uses the OpenAI subscription configured in OpenCode, sends the public kernel prompts, and saves local event logs. Review generated Rust as trusted local code before using this experiment outside the controlled first-draft setting.
+
+```sh
+OPENCODE_BIN=/absolute/path/to/native/opencode python scripts/run_trial.py BOULDER GGML CANDLE NEW_OUTPUT_DIRECTORY
+```

@@ -8,7 +8,10 @@ import sys
 import time
 
 root = Path(__file__).resolve().parents[1]
-work, verifier, ggml, candle = map(Path, sys.argv[1:])
+work, ggml, candle, output = map(Path, sys.argv[1:])
+output.mkdir(parents=True, exist_ok=False)
+verifier = root / "verifier"
+prior_hashes = json.loads((root/"blind/prior-hashes.json").read_text())
 report = []
 for fmt in ("q4_0", "q4_1", "q5_0", "q5_1", "q8_0"):
     row = {"format": fmt, "attempts": []}
@@ -23,14 +26,13 @@ for fmt in ("q4_0", "q4_1", "q5_0", "q5_1", "q8_0"):
         if not text:
             continue
         fence = re.fullmatch(r"```(?:rust)?\s*\n(.*?)\n```", text, re.S)
-        dest = root/"blind"/(fmt+".rs")
+        dest = output/(fmt+".rs")
         dest.write_text((fence[1] if fence else text)+"\n")
-        row["prior_identical"] = sorted(str(p.relative_to(verifier)) for p in verifier.rglob("*.rs")
-                                        if p.read_bytes() == dest.read_bytes())
+        row["prior_identical"] = prior_hashes.get(hashlib.sha256(dest.read_bytes()).hexdigest(), [])
         start = time.monotonic()
         proc = subprocess.run([sys.executable, str(verifier/"check_width.py"), str(ggml), str(candle),
                                "--candidate",fmt,str(dest)], stdout=subprocess.PIPE, text=True)
         row["verify_wall_s"] = round(time.monotonic()-start,3)
         row["verification"] = json.loads(proc.stdout)[0]
         break
-(root/"blind"/"results.json").write_text(json.dumps(report,indent=2)+"\n")
+(output/"results.json").write_text(json.dumps(report,indent=2)+"\n")
